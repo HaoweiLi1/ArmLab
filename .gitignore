@@ -1,0 +1,11 @@
+.DS_Store
+._*
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.pytest_cache/
+
+# Local waypoint logs and camera captures
+myfile.txt
+saved_rgb_image*.png
+saved_depth_image*.png
