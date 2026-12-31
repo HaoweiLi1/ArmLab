@@ -1,0 +1,17 @@
+ #!/bin/bash
+
+# Build the Humble image pipeline for checkerboard calibration.
+# https://docs.nav2.org/tutorials/docs/camera_calibration.html
+
+# Use the setuptools version from the course environment.
+# https://robotics.stackexchange.com/questions/101255
+pip install setuptools==58.2.0
+
+sudo apt install ros-humble-camera-calibration-parsers
+sudo apt install ros-humble-camera-info-manager
+sudo apt install ros-humble-launch-testing-ament-cmake
+
+cd ~
+git clone -b humble https://github.com/ros-perception/image_pipeline.git
+cd ~/image_pipeline
+colcon build --symlink-install
